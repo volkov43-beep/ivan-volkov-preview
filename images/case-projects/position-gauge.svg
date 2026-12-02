@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 148" width="240" height="148">
+  <title>Концептуальная иллюстрация измерительного индикатора и направляющей</title>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" fill="none" stroke="#414a35" stroke-width=".7"/></pattern>
+    <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#30372a"/><stop offset="1" stop-color="#1c2119"/></linearGradient>
+    <linearGradient id="steel" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e0e5cf"/><stop offset=".55" stop-color="#b4bea4"/><stop offset="1" stop-color="#839076"/></linearGradient>
+  </defs>
+  <rect width="240" height="148" rx="10" fill="url(#base)"/>
+  <rect x="6" y="6" width="228" height="136" rx="6" fill="url(#grid)" opacity=".72"/>
+  <g fill="none" stroke="#a5af92" opacity=".6"><path d="M11 24V11h13m192 0h13v13m0 100v13h-13m-192 0H11v-13"/></g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="m42 109 109-47 47 17-110 50z" fill="#13190f"/><path d="m46 99 105-46 43 16-106 48z" fill="url(#steel)"/>
+    <path d="m46 99 42 18v10l-42-18z" fill="#707d65"/><path d="m88 117 106-48v10L88 127z" fill="#495741"/>
+    <path d="m59 100 104-46m-91 51 102-45" stroke="#56664b" stroke-width="3"/><path d="m80 109 104-46" stroke="#dbe7c8"/>
+    <path d="m119 81 22-10 15 5-22 11z" fill="#75866b"/><path d="M137 75V36" stroke="#acbba0" stroke-width="6"/><path d="M138 37h-24" stroke="#7e8e72" stroke-width="6"/>
+    <path d="M101 65v19m0-1v7" stroke="#dce6d0" stroke-width="3"/><path d="M101 87v5" stroke="#c6ff3e" stroke-width="2"/>
+    <circle cx="102" cy="48" r="26" fill="#69795e"/><circle cx="99" cy="46" r="25" fill="url(#steel)"/><circle cx="99" cy="46" r="19.5" fill="#232b1e"/>
+    <g stroke="#aebba1" stroke-width="1.5"><path d="M83 45h3m.2-9 2.2 2m4-8 1.1 3m6.4-4.5V32m7.3-.8-1.2 3m7.3 3-2.4 1.8m5 6h-3"/></g>
+    <path d="m99 46 9-10" stroke="#c6ff3e" stroke-width="2.4"/><circle cx="99" cy="46" r="2.5" fill="#d8e1cb"/>
+    <g fill="none" stroke="#9aab88"><path d="m154 104 29-13m-29 13v-15m0 15-16-5"/><path d="m178 92 5-1-2 4m-29-3 2-4 2 4"/></g>
+  </g>
+</svg>

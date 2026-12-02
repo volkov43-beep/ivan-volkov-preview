@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 148" width="240" height="148">
+  <title>Авторская иллюстрация выбора автокомпонента в каталоге с перекидными листами</title>
+  <defs>
+    <linearGradient id="backdrop" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#30372a"/><stop offset="1" stop-color="#1c2119"/></linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" fill="none" stroke="#414a35" stroke-width=".7"/></pattern>
+    <linearGradient id="page" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#b9c5a9"/><stop offset="1" stop-color="#829576"/></linearGradient>
+    <linearGradient id="metal" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#dfe5d1"/><stop offset=".45" stop-color="#acb69e"/><stop offset="1" stop-color="#77866e"/></linearGradient>
+  </defs>
+  <rect width="240" height="148" rx="10" fill="url(#backdrop)"/>
+  <rect x="6" y="6" width="228" height="136" rx="6" fill="url(#grid)" opacity=".72"/>
+  <path d="M11 24V11h13m192 0h13v13m0 100v13h-13m-192 0H11v-13" fill="none" stroke="#a5af92" opacity=".6"/>
+  <path d="m40 116 32-23 119-16 13 23-37 20-111 11z" fill="#12170f" opacity=".7"/>
+  <g transform="translate(57 42) skewX(-12) rotate(-8)" stroke-linejoin="round">
+    <path d="M12-8h79l7-5h19v5h11v72H12z" fill="#596b50" stroke="#98a98c"/>
+    <path d="M6-3h60l7-5h21v5h26v74H6z" fill="#75866a" stroke="#a8b79b"/>
+    <path d="M0 3h34l6-5h21v5h53v73H0z" fill="url(#page)" stroke="#c6d1ba"/>
+    <path d="M0 76h114v4H0z" fill="#53624c"/>
+    <g fill="#4b5b43">
+      <circle cx="19" cy="12" r="4"/><circle cx="91" cy="12" r="4"/>
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M19 12C7 10 10-15 23-15q8 0 8 8M91 12C79 10 82-15 95-15q8 0 8 8" stroke="#3d4837" stroke-width="5"/>
+      <path d="M17.5 10C10 7 13-13 23-13m66.5 23C82 7 85-13 95-13" stroke="#c7d1b9" stroke-width="2.3"/>
+    </g>
+    <g transform="translate(29 45) rotate(-12)">
+      <path d="m7-6 49 .2 3 3v6l-3 3H7z" fill="url(#metal)" stroke="#4b5844" stroke-width="1.3"/>
+      <path d="m33-6-4 12m10-12-4 12m10-12-4 12m10-12-4 12m10-12-4 12" fill="none" stroke="#68765f" stroke-width="1.6"/>
+      <path d="m0-13 13 2 5 10-6 10-12 4-9-8v-11z" fill="#687861" stroke="#53614b"/>
+      <path d="m0-13 9 7v9L0 13l-9-8v-11z" fill="#bdc8b0" stroke="#53614b"/>
+      <path d="m9-6 4-5 5 10-9 4z" fill="#84947b"/>
+    </g>
+  </g>
+  <path d="m161 86 32 15-14 5 10 17-8 4-10-17-9 12z" fill="#c6ff3e" stroke="#303c28" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>

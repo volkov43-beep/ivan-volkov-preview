@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="48 0 384 139" fill="none" stroke-linejoin="round" style="--ink:var(--background, #0b0d08);--shade:var(--background-alt, #171a12);--line:var(--caption, #9aab8c);--bright:var(--accent, #c6ff3e);--paper:var(--text, #f5f7ee);--plane:color-mix(in srgb,var(--line) 45%,var(--shade));--seat:color-mix(in srgb,var(--line) 66%,var(--shade));--edge:color-mix(in srgb,var(--line) 80%,var(--paper));--face:color-mix(in srgb,var(--line) 27%,var(--shade));--highlight:color-mix(in srgb,var(--bright) 74%,var(--shade))">
+  <g opacity=".48">
+    <polygon points="156.0,34.2 227.5,52.4 161.8,85.9 90.3,67.7" fill="var(--ink)" />
+    <polygon points="294.3,64.5 401.0,91.7 314.6,135.9 207.9,108.7" fill="var(--ink)" />
+    <polyline points="112.0,52.3 85.0,66.1 119.1,74.8" fill="none" stroke="var(--line)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="373.5,83.7 399.9,90.4 379.2,101.0" fill="none" stroke="var(--line)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g>
+    <polygon points="138.8,23.3 145.4,25.0 145.4,47.0 138.8,45.3" fill="var(--face)" />
+    <polygon points="149.9,22.7 145.4,25.0 145.4,47.0 149.9,44.7" fill="var(--shade)" />
+    <polygon points="143.3,21.0 149.9,22.7 145.4,25.0 138.8,23.3" fill="var(--plane)" stroke="var(--edge)" stroke-width=".8" />
+    <polygon points="183.9,34.8 190.5,36.5 190.5,58.5 183.9,56.8" fill="var(--face)" />
+    <polygon points="195.0,34.2 190.5,36.5 190.5,58.5 195.0,56.2" fill="var(--shade)" />
+    <polygon points="188.4,32.5 195.0,34.2 190.5,36.5 183.9,34.8" fill="var(--plane)" stroke="var(--edge)" stroke-width=".8" />
+    <polygon points="104.6,40.8 111.2,42.5 111.2,64.5 104.6,62.8" fill="var(--face)" />
+    <polygon points="115.7,40.2 111.2,42.5 111.2,64.5 115.7,62.2" fill="var(--shade)" />
+    <polygon points="109.1,38.5 115.7,40.2 111.2,42.5 104.6,40.8" fill="var(--plane)" stroke="var(--edge)" stroke-width=".8" />
+    <polygon points="149.7,52.3 156.3,54.0 156.3,76.0 149.7,74.3" fill="var(--face)" />
+    <polygon points="160.8,51.7 156.3,54.0 156.3,76.0 160.8,73.7" fill="var(--shade)" />
+    <polygon points="154.2,50.0 160.8,51.7 156.3,54.0 149.7,52.3" fill="var(--plane)" stroke="var(--edge)" stroke-width=".8" />
+    <polygon points="96.6,36.5 157.1,51.9 157.1,56.9 96.6,41.5" fill="var(--face)" />
+    <polygon points="203.0,28.5 157.1,51.9 157.1,56.9 203.0,33.5" fill="var(--shade)" />
+    <polygon points="142.5,13.1 203.0,28.5 157.1,51.9 96.6,36.5" fill="var(--plane)" stroke="var(--edge)" stroke-width=".8" />
+    <polygon points="135.2,26.2 161.6,33.0 161.6,34.5 135.2,27.7" fill="var(--face)" />
+    <polygon points="175.1,26.1 161.6,33.0 161.6,34.5 175.1,27.6" fill="var(--shade)" />
+    <polygon points="148.7,19.3 175.1,26.1 161.6,33.0 135.2,26.2" fill="var(--seat)" stroke="var(--edge)" stroke-width=".8" />
+    <polygon points="148.7,19.8 175.1,26.6 176.9,9.6 150.5,2.9" fill="var(--shade)" stroke="var(--edge)" />
+    <polyline points="152.9,15.2 169.4,19.4" fill="none" stroke="var(--bright)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="135.7,39.8 156.6,45.1 156.6,46.3 135.7,41.0" fill="var(--face)" />
+    <polygon points="169.2,38.6 156.6,45.1 156.6,46.3 169.2,39.8" fill="var(--shade)" />
+    <polygon points="148.3,33.3 169.2,38.6 156.6,45.1 135.7,39.8" fill="var(--paper)" stroke="var(--edge)" stroke-width=".8" />
+    <polyline points="148.0,35.8 161.2,39.2" fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="144.4,37.6 152.1,39.6" fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="289.6,50.7 296.2,52.4 296.2,74.4 289.6,72.7" fill="var(--face)" />
+    <polygon points="300.7,50.1 296.2,52.4 296.2,74.4 300.7,72.1" fill="var(--shade)" />
+    <polygon points="294.1,48.4 300.7,50.1 296.2,52.4 289.6,50.7" fill="var(--plane)" stroke="var(--edge)" stroke-width=".8" />
+    <polygon points="372.1,71.7 378.7,73.4 378.7,95.4 372.1,93.7" fill="var(--face)" />
+    <polygon points="383.2,71.1 378.7,73.4 378.7,95.4 383.2,93.1" fill="var(--shade)" />
+    <polygon points="376.6,69.4 383.2,71.1 378.7,73.4 372.1,71.7" fill="var(--plane)" stroke="var(--edge)" stroke-width=".8" />
+    <polygon points="231.1,80.6 237.7,82.3 237.7,104.3 231.1,102.6" fill="var(--face)" />
+    <polygon points="242.2,80.0 237.7,82.3 237.7,104.3 242.2,102.0" fill="var(--shade)" />
+    <polygon points="235.6,78.3 242.2,80.0 237.7,82.3 231.1,80.6" fill="var(--plane)" stroke="var(--edge)" stroke-width=".8" />
+    <polygon points="313.6,101.6 320.2,103.3 320.2,125.3 313.6,123.6" fill="var(--face)" />
+    <polygon points="324.7,101.0 320.2,103.3 320.2,125.3 324.7,123.0" fill="var(--shade)" />
+    <polygon points="318.1,99.3 324.7,101.0 320.2,103.3 313.6,101.6" fill="var(--plane)" stroke="var(--edge)" stroke-width=".8" />
+    <polygon points="223.1,76.3 321.0,101.2 321.0,106.2 223.1,81.3" fill="var(--face)" />
+    <polygon points="391.2,65.3 321.0,101.2 321.0,106.2 391.2,70.3" fill="var(--shade)" />
+    <polygon points="293.3,40.4 391.2,65.3 321.0,101.2 223.1,76.3" fill="var(--plane)" stroke="var(--edge)" stroke-width=".8" />
+    <polygon points="285.9,57.0 312.3,63.7 312.3,65.2 285.9,58.5" fill="var(--face)" />
+    <polygon points="325.8,56.8 312.3,63.7 312.3,65.2 325.8,58.3" fill="var(--shade)" />
+    <polygon points="299.4,50.1 325.8,56.8 312.3,63.7 285.9,57.0" fill="var(--seat)" stroke="var(--edge)" stroke-width=".8" />
+    <polygon points="299.4,50.6 325.8,57.3 327.6,40.4 301.2,33.7" fill="var(--shade)" stroke="var(--edge)" />
+    <polyline points="303.6,46.0 320.1,50.2" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="303.8,74.3 324.7,79.6 324.7,80.8 303.8,75.5" fill="var(--face)" />
+    <polygon points="337.3,73.2 324.7,79.6 324.7,80.8 337.3,74.4" fill="var(--shade)" />
+    <polygon points="316.4,67.8 337.3,73.2 324.7,79.6 303.8,74.3" fill="var(--paper)" stroke="var(--edge)" stroke-width=".8" />
+    <polyline points="316.1,70.3 329.3,73.7" fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="312.5,72.2 320.2,74.1" fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="264.7,77.1 291.1,83.8 291.1,85.3 264.7,78.6" fill="var(--face)" />
+    <polygon points="304.6,76.9 291.1,83.8 291.1,85.3 304.6,78.4" fill="var(--shade)" />
+    <polygon points="278.2,70.2 304.6,76.9 291.1,83.8 264.7,77.1" fill="var(--seat)" stroke="var(--edge)" stroke-width=".8" />
+    <polygon points="278.2,70.7 304.6,77.4 306.4,60.5 280.0,53.8" fill="var(--shade)" stroke="var(--edge)" />
+    <polyline points="282.4,66.1 298.9,70.3" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="189.9,36.8 262.5,55.3" fill="none" stroke="var(--bright)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="258.9,49.6 262.5,55.3 246.3,56.0" fill="none" stroke="var(--bright)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="246.1,62.9 175.7,44.9" fill="none" stroke="var(--line)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="189.9,44.4 175.7,44.9 179.1,49.9" fill="none" stroke="var(--line)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

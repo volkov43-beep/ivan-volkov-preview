@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 148" width="240" height="148">
+  <title>Концептуальная иллюстрация литой детали и разъёмной формы</title>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" fill="none" stroke="#414a35" stroke-width=".7"/></pattern>
+    <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#30372a"/><stop offset="1" stop-color="#1c2119"/></linearGradient>
+    <linearGradient id="steel" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e0e5cf"/><stop offset=".55" stop-color="#b4bea4"/><stop offset="1" stop-color="#839076"/></linearGradient>
+  </defs>
+  <rect width="240" height="148" rx="10" fill="url(#base)"/>
+  <rect x="6" y="6" width="228" height="136" rx="6" fill="url(#grid)" opacity=".72"/>
+  <g fill="none" stroke="#a5af92" opacity=".6"><path d="M11 24V11h13m192 0h13v13m0 100v13h-13m-192 0H11v-13"/></g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="m44 100 78-34 75 27-79 38z" fill="#12180f" opacity=".7"/>
+    <path d="m45 91 70-31 72 25-72 33z" fill="url(#steel)"/><path d="m45 91 70 27v13l-70-26z" fill="#77846b"/><path d="m115 118 72-33v13l-72 33z" fill="#495640"/>
+    <path d="m62 91 53-23 53 18-53 25z" fill="#55634d"/><ellipse cx="116" cy="89" rx="31" ry="12" fill="#273023"/>
+    <path d="M84 53c0 9 15 15 33 15s34-6 34-15v18c0 9-16 16-34 16s-33-7-33-16z" fill="#65735a"/>
+    <path d="M78 47c0 10 18 18 39 18s39-8 39-18v7c0 10-18 18-39 18s-39-8-39-18z" fill="#879678"/>
+    <path fill-rule="evenodd" d="M78 47a39 18 0 1 0 78 0 39 18 0 1 0-78 0zm21 0a18 8 0 1 1 36 0 18 8 0 1 1-36 0z" fill="url(#steel)"/>
+    <g fill="#637158"><ellipse cx="91" cy="46" rx="3.4" ry="1.6"/><ellipse cx="142" cy="47" rx="3.4" ry="1.6"/><ellipse cx="117" cy="34" rx="3.4" ry="1.6"/><ellipse cx="117" cy="60" rx="3.4" ry="1.6"/></g>
+    <path d="M79 47c0-7 11-14 25-16" fill="none" stroke="#c6ff3e" stroke-width="2.8"/>
+    <g fill="none" stroke="#a4b395"><path d="M117 21v8m0 47v19" stroke-dasharray="3 4"/><path d="m156 46 27-11h14m-12 61 20-9m-23 15 17-8"/></g>
+  </g>
+</svg>

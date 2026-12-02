@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="148" viewBox="0 0 240 148">
+  <title>Авторская иллюстрация аналитической группировки данных: предметная сортировочная доска и геометрические элементы</title>
+  <defs>
+    <linearGradient id="ground" x2="1" y2="1"><stop stop-color="#30372a"/><stop offset="1" stop-color="#1c2119"/></linearGradient>
+    <linearGradient id="face" x2="1" y2="1"><stop stop-color="#d6dcc6"/><stop offset="1" stop-color="#9caa8e"/></linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" fill="none" stroke="#414a35" stroke-width=".7"/></pattern>
+  </defs>
+  <rect width="240" height="148" rx="10" fill="url(#ground)"/>
+  <rect x="6" y="6" width="228" height="136" rx="6" fill="url(#grid)" opacity=".72"/>
+  <path d="M11 24V11h13m192 0h13v13m0 100v13h-13m-192 0H11v-13" fill="none" stroke="#a5af92" opacity=".6"/>
+  <path d="m22 77 120-50 78 54-124 54z" fill="#11170e" opacity=".75"/>
+  <g transform="matrix(.88 -.33 .57 .63 22 75)" stroke-linejoin="round">
+    <path d="M0 0h150v84H0z" fill="#66775d" transform="translate(0 8)"/>
+    <rect width="150" height="84" rx="5" fill="url(#face)" stroke="#cdd6bb" stroke-width="1.7"/>
+    <g fill="#5c7055" stroke="#e2e7d3" stroke-width="1.5">
+      <rect x="8" y="8" width="40" height="68" rx="4"/>
+      <rect x="55" y="8" width="40" height="68" rx="4"/>
+      <rect x="102" y="8" width="40" height="68" rx="4"/>
+    </g>
+    <g fill="#354933">
+      <circle cx="28" cy="27" r="12"/><circle cx="28" cy="56" r="12"/>
+      <path d="m75 14 15 14-15 14-15-14zm0 28 15 14-15 14-15-14z"/>
+      <rect x="111" y="16" width="22" height="22" rx="2"/>
+      <rect x="111" y="45" width="22" height="22" rx="2"/>
+    </g>
+    <g fill="#becbb1" stroke="#d6dfc7">
+      <circle cx="28" cy="24" r="10.5"/><circle cx="28" cy="53" r="10.5"/>
+      <path d="m75 11 13 12-13 12-13-12zm0 29 13 12-13 12-13-12z"/>
+      <rect x="112" y="42" width="20" height="20" rx="2"/>
+    </g>
+  </g>
+  <path d="m134 41 21-8 12 13-21 8z" fill="#6a8b43"/>
+  <path d="m146 50 22-8v5l-22 8z" fill="#779a48"/>
+  <path d="m132 36 22-8 14 14-22 8z" fill="#c6ff3e" stroke="#d0e99c"/>
+</svg>
