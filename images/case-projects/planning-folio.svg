@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 148" width="240" height="148">
+  <title>Концептуальная иллюстрация папки с разделителями для планирования</title>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" fill="none" stroke="#414a35" stroke-width=".7"/></pattern>
+    <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#30372a"/><stop offset="1" stop-color="#1c2119"/></linearGradient>
+    <linearGradient id="steel" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e0e5cf"/><stop offset=".55" stop-color="#b4bea4"/><stop offset="1" stop-color="#839076"/></linearGradient>
+  </defs>
+  <rect width="240" height="148" rx="10" fill="url(#base)"/>
+  <rect x="6" y="6" width="228" height="136" rx="6" fill="url(#grid)" opacity=".72"/>
+  <g fill="none" stroke="#a5af92" opacity=".6"><path d="M11 24V11h13m192 0h13v13m0 100v13h-13m-192 0H11v-13"/></g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="m41 107 89-44 70 24-92 45z" fill="#11160e" opacity=".7"/>
+    <path d="m46 91 85-40 60 22-85 43z" fill="#63735a"/><path d="m46 91 60 25v12l-60-24z" fill="#74846a"/><path d="m106 116 85-43v12l-85 43z" fill="#46533f"/>
+    <path d="m53 89 80-39 53 20-80 40z" fill="#bcc6ad"/><path d="m54 84 79-38 53 20-80 40z" fill="#798c6e"/>
+    <path d="m50 76 82-40 58 22-84 41z" fill="url(#steel)"/><path d="m50 76 56 23v5L50 82z" fill="#859477"/><path d="m106 99 84-41v5l-84 41z" fill="#6d7e61"/>
+    <path d="m49 67 16-8 10 3 56-27 57 21-83 41-56-23z" fill="#526349" stroke="#a4b199" stroke-width="1"/>
+    <path d="m52 65 16-8 11 3 52-26 57 21-83 41-53-20z" fill="#8e9e7f"/>
+    <path d="m73 65 55-27 41 16-55 27z" fill="#b3c2a4"/><path d="m80 66 16 6m-6-11 15 5" stroke="#778b68" stroke-width="2"/>
+    <path d="m137 37 8-4 26 10-8 4z" fill="#c6ff3e"/><path d="m175 63 10-5v7l-10 5z" fill="#c6ff3e"/>
+    <g fill="none" stroke="#9aa98b"><path d="m66 40 29-14h15m59 73 23-11m-18 15 18-9"/></g>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="148" viewBox="0 0 240 148">
+  <title>Авторская иллюстрация игровой коробки с клапанами и плоской коробки со съёмной крышкой</title>
+  <defs>
+    <linearGradient id="ground" x2="1" y2="1"><stop stop-color="#30372a"/><stop offset="1" stop-color="#1c2119"/></linearGradient>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#d6dcc6"/><stop offset="1" stop-color="#a7b498"/></linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" fill="none" stroke="#414a35" stroke-width=".7"/></pattern>
+  </defs>
+  <rect width="240" height="148" rx="10" fill="url(#ground)"/>
+  <rect x="6" y="6" width="228" height="136" rx="6" fill="url(#grid)" opacity=".72"/>
+  <path d="M11 24V11h13m192 0h13v13m0 100v13h-13m-192 0H11v-13" fill="none" stroke="#a5af92" opacity=".6"/>
+
+  <path d="m28 97 54 22 47-18-48-27zm70 18 58 18 64-25-62-16z" fill="#11170e" opacity=".72"/>
+  <g stroke-linejoin="round">
+    <path d="m37 51 29-12 48 16-31 17z" fill="#384535"/>
+    <path d="m38 51-9-9 14-11 23 8z" fill="#9daa90" stroke="#bac6ac"/>
+    <path d="m66 39-2-17q0-4 4-3l39 12q4 1 5 5l2 19z" fill="url(#paper)" stroke="#d9dfc9"/>
+    <path d="m84 69 30-14 9-12-19 4z" fill="#809373" stroke="#b8c5a9"/>
+    <path d="m36 51 48 17v51l-48-19z" fill="#aab69c" stroke="#9da98e"/>
+    <path d="m84 68 30-13v48l-30 16z" fill="#65785b" stroke="#627254"/>
+    <path d="m36 51 48 17 30-13" fill="none" stroke="#d5ddc3" stroke-width="1.6"/>
+    <path d="m44 96 31 12" fill="none" stroke="#839477"/>
+
+    <path d="m96 93 60 18 55-22v17l-55 24-60-19z" fill="#617456"/>
+    <path d="m96 93 60 18v19l-60-19z" fill="#849477"/>
+    <path d="m93 81 54-23 67 20-57 25z" fill="url(#paper)" stroke="#cdd6bd"/>
+    <path d="m93 81 64 22v13L93 94z" fill="#98a78a"/>
+    <path d="m157 103 57-25v13l-57 25z" fill="#75856a"/>
+    <path d="m94 95 63 22 55-25" fill="none" stroke="#43533b" stroke-width="1.8"/>
+    <path d="m107 76 7-3 64 21-7 3z" fill="#c6ff3e"/>
+    <path d="m171 97 7-3v12l-7 3z" fill="#99bc64"/>
+  </g>
+</svg>

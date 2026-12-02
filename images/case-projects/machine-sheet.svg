@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 148" width="240" height="148">
+  <title>Концептуальная иллюстрация станочного узла и технического листа</title>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" fill="none" stroke="#414a35" stroke-width=".7"/></pattern>
+    <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#30372a"/><stop offset="1" stop-color="#1c2119"/></linearGradient>
+    <linearGradient id="steel" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e0e5cf"/><stop offset=".55" stop-color="#b4bea4"/><stop offset="1" stop-color="#839076"/></linearGradient>
+  </defs>
+  <rect width="240" height="148" rx="10" fill="url(#base)"/>
+  <rect x="6" y="6" width="228" height="136" rx="6" fill="url(#grid)" opacity=".72"/>
+  <g fill="none" stroke="#a5af92" opacity=".6"><path d="M11 24V11h13m192 0h13v13m0 100v13h-13m-192 0H11v-13"/></g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="m57 108 72-32 65 23-72 34z" fill="#10150e" opacity=".65"/>
+    <path d="m54 97 67-30 61 22-68 32z" fill="url(#steel)"/>
+    <path d="m54 97 60 24v10l-60-25z" fill="#69765e"/><path d="m114 121 68-32v10l-68 32z" fill="#47533f"/>
+    <path d="m69 92 25-12 42 15-26 13z" fill="#313b2d"/><path d="m75 92 23-10m-13 14 23-10m-13 14 23-10" stroke="#aebb9c" stroke-width="2"/>
+    <path d="M126 75V35l15-7 14 5v43l-16 8z" fill="#687760"/><path d="m141 28 14 5-15 7-14-5z" fill="#c6cfb7"/><path d="m140 40 15-7v43l-15 8z" fill="#47563f"/>
+    <path d="m89 42 48-22 28 10-48 22z" fill="url(#steel)"/><path d="m89 42 28 10v15L89 57z" fill="#819174"/><path d="m117 52 48-22v14l-48 23z" fill="#59694e"/>
+    <path d="m96 59 12 4v9l-5 5-7-5z" fill="#b9c5ac"/><path d="M102 75v10" stroke="#c6ff3e" stroke-width="2.5"/>
+    <g fill="none" stroke="#b7cb9d" opacity=".85"><path d="m41 83 1-27 33-15M38 57l8-3m-8 32 7-4"/><path d="m173 65 24-11m-24 16 17-8m-17 14 21-10"/></g>
+  </g>
+</svg>
